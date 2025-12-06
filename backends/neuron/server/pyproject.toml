@@ -8,7 +8,7 @@ version = "VERSION"
 authors = [{name="David Corvoysier", email="david@huggingface.co" }]
 description = "TGI compatible inference server for AWS Neuronx platforms"
 dependencies = [
-    'protobuf > 3.20.1, < 4',
+    'protobuf > 3.20.1, < 7',
     'grpcio == 1.57.0',
     'grpcio-status == 1.48.2',
     'grpcio-reflection == 1.48.2',

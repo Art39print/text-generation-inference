@@ -9,7 +9,7 @@ text-generation-server = 'text_generation_server.cli:app'
 
 [tool.poetry.dependencies]
 python = ">=3.9,<3.13"
-protobuf = "^5.0"
+protobuf = "^5.29"
 grpcio = "^1.71.1"
 grpcio-status = "*"
 grpcio-reflection = "*"
@@ -22,7 +22,7 @@ opentelemetry-instrumentation-grpc = "^0.53b0"
 hf-transfer = "^0.1.9"
 sentencepiece = "^0.2.0"
 peft = "^0.15"
-transformers = "^4.52.4"
+transformers = "^4.53.0"
 numpy = "^1.26"
 accelerate = "^1.7.0"
 outlines= { version = "^0.0.36", optional = true }

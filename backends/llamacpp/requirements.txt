@@ -1,4 +1,4 @@
-transformers==4.49
+transformers==4.53.0
 huggingface-hub==0.28.1
 hf-transfer==0.1.9
-torch==2.6.0
+torch==2.8.0

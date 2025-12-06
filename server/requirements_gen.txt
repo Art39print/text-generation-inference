@@ -117,11 +117,11 @@ packaging==25.0
     #   kernels
     #   opentelemetry-instrumentation
     #   transformers
-pillow==11.2.1
+pillow==11.3.0
     # via text-generation-server (pyproject.toml)
 prometheus-client==0.21.1
     # via text-generation-server (pyproject.toml)
-protobuf==5.29.4
+protobuf==5.29.5
     # via
     #   text-generation-server (pyproject.toml)
     #   googleapis-common-protos
@@ -140,7 +140,7 @@ pyyaml==6.0.2
     #   transformers
 regex==2024.11.6
     # via transformers
-requests==2.32.3
+requests==2.32.4
     # via
     #   huggingface-hub
     #   opentelemetry-exporter-otlp-proto-http
@@ -157,7 +157,7 @@ scipy==1.15.3
     # via text-generation-server (pyproject.toml)
 sentencepiece==0.2.0
     # via text-generation-server (pyproject.toml)
-setuptools==80.4.0
+setuptools==80.9.0
     # via grpcio-tools
 shellingham==1.5.4
     # via typer
@@ -169,7 +169,7 @@ tqdm==4.67.1
     # via
     #   huggingface-hub
     #   transformers
-transformers==4.51.3
+transformers==4.53.0
     # via text-generation-server (pyproject.toml)
 typer==0.15.3
     # via text-generation-server (pyproject.toml)
@@ -180,7 +180,7 @@ typing-extensions==4.13.2
     #   huggingface-hub
     #   opentelemetry-sdk
     #   typer
-urllib3==2.4.0
+urllib3==2.6.0
     # via requests
 wrapt==1.17.2
     # via
