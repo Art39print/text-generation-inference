@@ -6,7 +6,7 @@ accelerate==1.6.0
     #   peft
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.11.18
+aiohttp==3.13.3
     # via
     #   datasets
     #   fsspec
@@ -49,7 +49,7 @@ diskcache==5.6.3
     # via outlines
 einops==0.8.1
     # via text-generation-server (pyproject.toml)
-filelock==3.18.0
+filelock==3.19.1
     # via
     #   datasets
     #   huggingface-hub
@@ -318,7 +318,7 @@ safetensors==0.5.3
     #   transformers
 scipy==1.15.3
     # via text-generation-server (pyproject.toml)
-sentencepiece==0.2.0
+sentencepiece==0.2.1
     # via text-generation-server (pyproject.toml)
 setuptools==80.4.0
     # via triton
@@ -347,7 +347,7 @@ tqdm==4.67.1
     #   outlines
     #   peft
     #   transformers
-transformers==4.51.3
+transformers==4.53.0
     # via
     #   text-generation-server (pyproject.toml)
     #   compressed-tensors
@@ -371,7 +371,7 @@ typing-inspection==0.4.0
     # via pydantic
 tzdata==2025.2
     # via pandas
-urllib3==2.4.0
+urllib3==2.6.3
     # via requests
 wrapt==1.17.2
     # via
